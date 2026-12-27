@@ -30,7 +30,7 @@
 
 **实验感想不必写成结果分析。** 只要与实际做过的任务相符，就可以用自然的第一人称谈对方法的理解，不强行列数据、编调试经历或套用每章相同的结构。报告里的原理、步骤、结果、总结要各自发挥作用，不重复教学式说明。
 
-更多场景见 [10 个回归示例与判定清单](references/regression-cases.md)，可用于比较不同版本的实际改写表现。
+想看同一份记录怎样分别写成结果分析和心得，可以读[不同文体的改写对照](references/editing-examples.md)。另有 [20 个回归示例与判定清单](references/regression-cases.md)，供试改时逐项核对。
 
 ## 安装
 
@@ -60,6 +60,10 @@ git clone https://github.com/Sakurajima-Mai-AI/write-natural.git .agents/skills/
 
 > 用 $write-natural 改写结果分析和实验心得。结果分析对照图 3 和表 2，心得只写笔记里提到的调试过程。保留图号、数据和单位，直接给正文。
 
+**参考自己的样文**
+
+> 用 $write-natural 润色第三章的实验感想。第二章的感想是我喜欢的写法，供你参考语气和详略。第三章只用本章笔记里记过的操作和体会，保留已经说清楚的句子。
+
 **论文与文献综述**
 
 > 用 $write-natural 润色第二章。把讨论同一问题的文献放在一起，保留各自的结论和引文编号。有些研究用的指标不同，请写明差异。
@@ -79,7 +83,7 @@ git clone https://github.com/Sakurajima-Mai-AI/write-natural.git .agents/skills/
 ## 改稿时会保留什么
 
 - 论文里保留术语、公式、引用归属和结论的适用范围。原文写“可能”的地方，改稿后也应保留相应的不确定性。
-- 实验报告里区分仿真、实测和计划中的验证。遇到数据冲突，指出需要核对的位置。
+- 实验报告里区分仿真、实测和计划中的验证。写“符合要求”前，对照图题、表头和任务书核实判据。例如，误差恰好为 2 mm 时，满足“不超过 2 mm”，却不满足“小于 2 mm”。遇到数据冲突，指出需要核对的位置。
 - 个人表达里保留真实的分工、经历和判断。第一人称按语境取舍，不设次数上限。
 - 原句清楚、自然时可以原样保留。这个 Skill 不判断作者身份，也不预测 AI 检测分数。
 
@@ -88,3 +92,5 @@ git clone https://github.com/Sakurajima-Mai-AI/write-natural.git .agents/skills/
 **@Sakurajima-Mai-AI** 提出写作需求、挑选例句并反馈每轮改稿的问题。**ChatGPT（OpenAI Codex）** 整理写作规则、编写示例并试改不同文体。
 
 写作思路最初参考了 [wzk1015/Codex-Humanize-Skill](https://github.com/wzk1015/Codex-Humanize-Skill)。后续修订还参考了 [Humanizer-zh](https://github.com/op7418/Humanizer-zh)、[zh-paper-polish](https://github.com/DawnJson/zh-paper-polish)、[sciwrite](https://github.com/labarba/sciwrite) 和 [anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing)。
+
+关于如何参考作者样文、核对摘要与图表、按实验要求组织结果，还借鉴了 [natural-voice-editor](https://github.com/pvaskas/natural-voice-editor/blob/main/SKILL.md)、[paper-writing](https://github.com/msimchowitz/writing-skills/blob/main/for-agents/paper-writing/SKILL.md) 和 [course-lab-report](https://github.com/c0ffee-milk/course-lab-report/blob/main/skills/course-lab-report/SKILL.md) 的思路。
