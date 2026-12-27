@@ -28,6 +28,10 @@
 
 以上均为演示数据。实际改稿只使用原稿和可核实的材料。
 
+**实验感想不必写成结果分析。** 只要与实际做过的任务相符，就可以用自然的第一人称谈对方法的理解，不强行列数据、编调试经历或套用每章相同的结构。报告里的原理、步骤、结果、总结要各自发挥作用，不重复教学式说明。
+
+更多场景见 [10 个回归示例与判定清单](references/regression-cases.md)，可用于比较不同版本的实际改写表现。
+
 ## 安装
 
 已安装 Git 的用户可以在终端运行以下命令，将 Skill 安装到当前用户的 Codex 技能目录。PowerShell、Bash 和 Zsh 都可以使用这条命令。
@@ -44,6 +48,8 @@ git clone https://github.com/Sakurajima-Mai-AI/write-natural.git .agents/skills/
 
 也可以下载仓库 ZIP，解压后将包含 [SKILL.md](SKILL.md) 和 [agents/openai.yaml](agents/openai.yaml) 的目录改名为 `write-natural`，放到上述任一位置。确认 `SKILL.md` 就在 `write-natural` 目录下。
 
+已通过 Git 安装的用户，可在对应的 write-natural 目录执行 `git pull --ff-only` 更新规则。若有未提交的本地修改，请先保留它们。
+
 详见 [Codex 官方技能指南](https://learn.chatgpt.com/docs/build-skills)。
 
 ## 使用
@@ -57,6 +63,10 @@ git clone https://github.com/Sakurajima-Mai-AI/write-natural.git .agents/skills/
 **论文与文献综述**
 
 > 用 $write-natural 润色第二章。把讨论同一问题的文献放在一起，保留各自的结论和引文编号。有些研究用的指标不同，请写明差异。
+
+**全文审查**
+
+> 用 $write-natural 检查整份报告，包括目的、原理、步骤、结果和总结。保留必要的公式、图表和代码，合并重复说明和过碎的段落。如果能预览最终文档，再核对实际分页、目录和正文页数。
 
 **只诊断，暂不改稿**
 
