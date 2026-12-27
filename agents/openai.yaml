@@ -1,4 +1,4 @@
 interface:
   display_name: "自然写作与去 AI 味"
   short_description: "润色论文、实验报告和日常文字，按文体调整人称，保留原有语气、数据与论证"
-  default_prompt: "请用 $write-natural 润色这段文字，减少重复自述，保留原有语气、数据和引用，直接给出正文。"
+  default_prompt: "请用 $write-natural 润色这段文字，按文体减少套话、重复解释与模板化结构，保留原意、语气、数据和引用，直接给出正文。"
